@@ -1,0 +1,381 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consultancy - Priyam Infosystems</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            footer: '#0B294D',
+                            primary: '#1759AA',
+                            heading: '#212121',
+                            body: '#555555',
+                            white: '#FFFFFE',
+                            btn: '#0A294D',
+                            section: '#e6f6fa',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body class="font-sans text-brand-body antialiased">
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <!-- Logo Row (Dark Blue Background) -->
+        <div class="bg-brand-primary">
+            <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+                <div class="flex items-center">
+                    <a href="../index.html" class="flex items-center gap-3">
+                        <img src="../assets/images/logo.png" alt="Priyam Infosystems"
+                            class="h-12 w-auto object-contain">
+                        <span class="text-2xl font-bold text-white">Priyam Infosystems</span>
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center gap-6">
+                    <img src="../assets/images/logo1.png" alt="Partner Logo 1" class="h-10 w-auto object-contain">
+                    <img src="../assets/images/logo2.png" alt="Partner Logo 2" class="h-10 w-auto object-contain">
+                    <img src="../assets/images/logo3.png" alt="Partner Logo 3" class="h-10 w-auto object-contain">
+                </div>
+            </div>
+        </div>
+        <nav class="container mx-auto px-4 py-3">
+            <div class="flex justify-center items-center">
+                <ul class="hidden md:flex space-x-8 text-brand-heading font-medium">
+                    <li><a href="../index.html" class="hover:text-brand-primary transition-colors">Home</a></li>
+                    <li class="relative group">
+                        <a href="../index.html#solutions"
+                            class="hover:text-brand-primary transition-colors flex items-center gap-1">Solutions <i
+                                class="fas fa-chevron-down text-xs"></i></a>
+                        <div
+                            class="absolute left-0 top-full mt-2 w-56 bg-white rounded-lg shadow-xl border border-gray-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                            <div class="py-2">
+                                <a href="../solutions/sdis.html"
+                                    class="block px-4 py-2 text-sm text-brand-body hover:bg-brand-section hover:text-brand-primary transition">SDIS
+                                    Integration</a>
+                                <a href="../solutions/multi-location.html"
+                                    class="block px-4 py-2 text-sm text-brand-body hover:bg-brand-section hover:text-brand-primary transition">Multi-Location
+                                    Sync</a>
+                                <a href="../solutions/tally-mobile.html"
+                                    class="block px-4 py-2 text-sm text-brand-body hover:bg-brand-section hover:text-brand-primary transition">Tally
+                                    on Mobile</a>
+                                <a href="../solutions/erp-integration.html"
+                                    class="block px-4 py-2 text-sm text-brand-body hover:bg-brand-section hover:text-brand-primary transition">ERP
+                                    Integration</a>
+                                <a href="../solutions/ecomm-integration.html"
+                                    class="block px-4 py-2 text-sm text-brand-body hover:bg-brand-section hover:text-brand-primary transition">E-Commerce
+                                    Integration</a>
+                                <a href="../solutions/builders-module.html"
+                                    class="block px-4 py-2 text-sm text-brand-body hover:bg-brand-section hover:text-brand-primary transition">Builders
+                                    Module</a>
+                                <a href="../solutions/voucher-approval.html"
+                                    class="block px-4 py-2 text-sm text-brand-body hover:bg-brand-section hover:text-brand-primary transition">Voucher
+                                    Approval</a>
+                                <a href="https://smarttally.com/" target="_blank"
+                                    class="block px-4 py-2 text-sm text-brand-body hover:bg-brand-section hover:text-brand-primary transition">SmartTally
+                                    Pro</a>
+                                <a href="https://smarttally.com/lite" target="_blank"
+                                    class="block px-4 py-2 text-sm text-brand-body hover:bg-brand-section hover:text-brand-primary transition">SmartTally
+                                    Lite</a>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="relative group">
+                        <a href="../index.html#products"
+                            class="hover:text-brand-primary transition-colors flex items-center gap-1">Products <i
+                                class="fas fa-chevron-down text-xs"></i></a>
+                        <div
+                            class="absolute left-0 top-full mt-2 w-56 bg-white rounded-lg shadow-xl border border-gray-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                            <div class="py-2">
+                                <a href="../products/tally-prime.html"
+                                    class="block px-4 py-2 text-sm text-brand-body hover:bg-brand-section hover:text-brand-primary transition">TallyPrime</a>
+                                <a href="../products/tally-server.html"
+                                    class="block px-4 py-2 text-sm text-brand-body hover:bg-brand-section hover:text-brand-primary transition">TallyPrime
+                                    Server</a>
+                                <a href="../products/tss.html"
+                                    class="block px-4 py-2 text-sm text-brand-body hover:bg-brand-section hover:text-brand-primary transition">Tally
+                                    Software Service</a>
+                                <a href="../products/sap-b1.html"
+                                    class="block px-4 py-2 text-sm text-brand-body hover:bg-brand-section hover:text-brand-primary transition">SAP
+                                    Business One</a>
+                                <a href="../products/acronis.html"
+                                    class="block px-4 py-2 text-sm text-brand-body hover:bg-brand-section hover:text-brand-primary transition">Acronis
+                                    Backup</a>
+                                <a href="../products/cloud-services.html"
+                                    class="block px-4 py-2 text-sm text-brand-body hover:bg-brand-section hover:text-brand-primary transition">Cloud
+                                    Services</a>
+                                <a href="../products/connect-21.html"
+                                    class="block px-4 py-2 text-sm text-brand-body hover:bg-brand-section hover:text-brand-primary transition">Connect
+                                    21</a>
+                                <a href="https://appx24.com/" target="_blank"
+                                    class="block px-4 py-2 text-sm text-brand-body hover:bg-brand-section hover:text-brand-primary transition">AppX24
+                                    � RDP Software</a>
+                                <a href="https://erpnext.com" target="_blank"
+                                    class="block px-4 py-2 text-sm text-brand-body hover:bg-brand-section hover:text-brand-primary transition">ERPNext</a>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="relative group">
+                        <a href="../index.html#services"
+                            class="hover:text-brand-primary transition-colors flex items-center gap-1">Services <i
+                                class="fas fa-chevron-down text-xs"></i></a>
+                        <div
+                            class="absolute left-0 top-full mt-2 w-56 bg-white rounded-lg shadow-xl border border-gray-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                            <div class="py-2">
+                                <a href="../services/customization.html"
+                                    class="block px-4 py-2 text-sm text-brand-body hover:bg-brand-section hover:text-brand-primary transition">Customization</a>
+                                <a href="../services/consultancy.html"
+                                    class="block px-4 py-2 text-sm text-brand-body hover:bg-brand-section hover:text-brand-primary transition">Consultancy</a>
+                                <a href="../services/support.html"
+                                    class="block px-4 py-2 text-sm text-brand-body hover:bg-brand-section hover:text-brand-primary transition">Support
+                                    & Training</a>
+                                <a href="../services/business-continuity.html"
+                                    class="block px-4 py-2 text-sm text-brand-body hover:bg-brand-section hover:text-brand-primary transition">Business
+                                    Continuity</a>
+                            </div>
+                        </div>
+                    </li>
+                    <li><a href="../about.html" class="hover:text-brand-primary transition-colors">About Us</a></li>
+                    <li><a href="../career.html" class="hover:text-brand-primary transition-colors">Career</a></li>
+                    <li><a href="../contact.html" class="hover:text-brand-primary transition-colors">Contact</a></li>
+                </ul>
+                <button id="mobile-menu-btn" class="md:hidden text-brand-heading text-2xl focus:outline-none"><i
+                        class="fas fa-bars"></i></button>
+            </div>
+            <div id="mobile-menu" class="hidden md:hidden mt-3 space-y-2 pb-4">
+                <a href="../index.html" class="block py-2 px-4 hover:bg-gray-50 text-brand-heading rounded">Home</a>
+                <a href="../index.html#solutions"
+                    class="block py-2 px-4 hover:bg-gray-50 text-brand-heading rounded">Solutions</a>
+                <a href="../index.html#products"
+                    class="block py-2 px-4 hover:bg-gray-50 text-brand-heading rounded">Products</a>
+                <a href="../index.html#services"
+                    class="block py-2 px-4 hover:bg-gray-50 text-brand-heading rounded">Services</a>
+                <a href="../about.html" class="block py-2 px-4 hover:bg-gray-50 text-brand-heading rounded">About Us</a>
+                <a href="../career.html" class="block py-2 px-4 hover:bg-gray-50 text-brand-heading rounded">Career</a>
+                <a href="../contact.html"
+                    class="block py-2 px-4 hover:bg-gray-50 text-brand-heading rounded">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="bg-brand-section py-12 lg:py-16">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl font-bold text-brand-heading animate-fade-in-up">Consultancy</h1>
+            <p class="mt-4 text-lg text-brand-body max-w-2xl mx-auto animate-fade-in-up delay-100">
+                Detailed information about Consultancy.
+            </p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="py-16 lg:py-24">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row gap-8">
+                <div class="lg:w-2/3">
+                    <p class="mb-6 text-brand-body leading-relaxed">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut
+                        labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                        laboris nisi ut aliquip ex ea commodo consequat.
+                    </p>
+                    <p class="mb-6 text-brand-body leading-relaxed">
+                        Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+                        pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt
+                        mollit anim id est laborum.
+                    </p>
+
+                    <h2 class="text-2xl font-bold text-brand-heading mb-4">Key Features</h2>
+                    <ul class="list-disc list-inside space-y-2 text-brand-body mb-8">
+                        <li>Feature one description goes here.</li>
+                        <li>Feature two description goes here.</li>
+                        <li>Feature three description goes here.</li>
+                        <li>Feature four description goes here.</li>
+                    </ul>
+
+                    <a href="../contact.html"
+                        class="inline-block bg-brand-btn text-white px-8 py-3 rounded-md font-semibold hover:bg-opacity-90 transition">Request
+                        a Demo</a>
+                </div>
+                <div class="lg:w-1/3">
+                    <div class="bg-brand-section p-6 rounded-xl border border-gray-100 sticky top-24">
+                        <h3 class="text-xl font-bold text-brand-heading mb-4">Interested?</h3>
+                        <p class="text-sm text-brand-body mb-4">Contact us today to learn how Consultancy can help your
+                            business.</p>
+                        <a href="../contact.html"
+                            class="block w-full text-center border-2 border-brand-primary text-brand-primary font-bold py-2 rounded hover:bg-brand-primary hover:text-white transition">Contact
+                            Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Mega Footer -->
+    <footer class="bg-brand-footer text-gray-300">
+        <!-- Main Footer Content -->
+        <div class="container mx-auto px-4 py-12">
+            <!-- Row 1: Solutions, Products, Services -->
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8 mb-12">
+                <!-- Solutions Column -->
+                <div>
+                    <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider mb-4">Solutions</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="../solutions/sdis.html" class="hover:text-white transition">SDIS Integration</a></li>
+                        <li><a href="../solutions/multi-location.html" class="hover:text-white transition">Multi-Location Sync</a></li>
+                        <li><a href="../solutions/tally-mobile.html" class="hover:text-white transition">Tally on Mobile</a></li>
+                        <li><a href="../solutions/erp-integration.html" class="hover:text-white transition">ERP Integration</a></li>
+                        <li><a href="../solutions/ecomm-integration.html" class="hover:text-white transition">E-Commerce Integration</a></li>
+                        <li><a href="../solutions/builders-module.html" class="hover:text-white transition">Builders Module</a></li>
+                        <li><a href="../solutions/voucher-approval.html" class="hover:text-white transition">Voucher Approval</a></li>
+                        <li><a href="https://smarttally.com/" target="_blank" class="hover:text-white transition">SmartTally Pro</a></li>
+                        <li><a href="https://smarttally.com/lite" target="_blank" class="hover:text-white transition">SmartTally Lite</a></li>
+                    </ul>
+                </div>
+
+                <!-- Products Column -->
+                <div>
+                    <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider mb-4">Products</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="../products/tally-prime.html" class="hover:text-white transition">TallyPrime</a></li>
+                        <li><a href="../products/tally-server.html" class="hover:text-white transition">TallyPrime Server</a></li>
+                        <li><a href="../products/tss.html" class="hover:text-white transition">Tally Software Service</a></li>
+                        <li><a href="../products/sap-b1.html" class="hover:text-white transition">SAP Business One</a></li>
+                        <li><a href="../products/acronis.html" class="hover:text-white transition">Acronis Backup</a></li>
+                        <li><a href="../products/cloud-services.html" class="hover:text-white transition">Cloud Services</a></li>
+                        <li><a href="../products/connect-21.html" class="hover:text-white transition">Connect 21</a></li>
+                        <li><a href="https://appx24.com/" target="_blank" class="hover:text-white transition">AppX24 � RDP Software</a></li>
+                        <li><a href="https://erpnext.com" target="_blank" class="hover:text-white transition">ERPNext</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services Column -->
+                <div>
+                    <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider mb-4">Services</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="../services/customization.html" class="hover:text-white transition">Customization</a></li>
+                        <li><a href="../services/consultancy.html" class="hover:text-white transition">Consultancy</a></li>
+                        <li><a href="../services/support.html" class="hover:text-white transition">Support & Training</a></li>
+                        <li><a href="../services/business-continuity.html" class="hover:text-white transition">Business Continuity</a></li>
+                    </ul>
+                </div>
+
+                <!-- Quick Links Column -->
+                <div>
+                    <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="../index.html" class="hover:text-white transition">Home</a></li>
+                        <li><a href="../about.html" class="hover:text-white transition">About Us</a></li>
+                        <li><a href="../career.html" class="hover:text-white transition">Career</a></li>
+                        <li><a href="../contact.html" class="hover:text-white transition">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info Column -->
+                <div>
+                    <h3 class="text-amber-400 font-bold text-sm uppercase tracking-wider mb-4">Contact Info</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-map-marker-alt mt-1 text-brand-primary flex-shrink-0"></i>
+                            <span>Priyam Infosystems Pvt. Ltd.<br>401-404, Neelkanth, 1, Bhawani Singh Road,<br>C-scheme, Jaipur-302001 (India)</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-phone text-brand-primary flex-shrink-0"></i>
+                            <span>+91 141 4005009</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-envelope text-brand-primary flex-shrink-0"></i>
+                            <span>support@priyaminfosystems.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Divider -->
+            <div class="border-t border-gray-700/50 my-8"></div>
+
+            <!-- Row 2: Logo, About, and Social Links -->
+            <div class="flex flex-col lg:flex-row justify-between items-center gap-8">
+                <!-- Logo and About -->
+                <div class="flex flex-col md:flex-row items-center gap-6">
+                    <a href="../index.html" class="flex-shrink-0">
+                        <img src="../assets/images/logo.png" alt="Priyam Infosystems" class="h-16 w-auto object-contain">
+                    </a>
+                    <p class="text-sm leading-relaxed max-w-md text-center md:text-left">
+                        Empowering businesses with intelligent Tally solutions and ERP integrations. Your growth is our priority.
+                    </p>
+                </div>
+
+                <!-- Social Media Links -->
+                <div class="flex items-center gap-4 lg:mr-24">
+                    <a href="https://www.linkedin.com/company/priyaminfosystems/" target="_blank" target="_blank" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-primary transition" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in text-lg"></i>
+                    </a>
+                    <a href="https://www.facebook.com/priyaminfosystems" target="_blank" target="_blank" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-primary transition" aria-label="Facebook">
+                        <i class="fab fa-facebook-f text-lg"></i>
+                    </a>
+                    <a href="https://www.instagram.com/priyaminfosystemspvtltd/" target="_blank" target="_blank" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-primary transition" aria-label="Instagram">
+                        <i class="fab fa-instagram text-lg"></i>
+                    </a>
+                    <a href="https://www.youtube.com/PriyamInfosystemsPvtLtd" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-primary transition" aria-label="YouTube" target="_blank"><i class="fab fa-youtube text-lg"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Copyright Bar -->
+        <div class="bg-brand-btn py-4">
+            <div class="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center text-sm">
+                <p>&copy; 2025 Priyam Infosystems. All rights reserved.</p>
+                                <div class="flex gap-4 mt-2 md:mt-0 lg:mr-24">
+                    <a href="../refund-cancellation.html" class="hover:text-white transition">Privacy Policy</a>
+                    <span>|</span>
+                    <a href="../refund-cancellation.html" class="hover:text-white transition">Refund & Cancellation</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Floating Action Buttons -->
+    <div class="fixed right-4 bottom-4 z-50 flex flex-col gap-3">
+        <!-- WhatsApp Button -->
+        <a href="https://api.whatsapp.com/send/?phone=918504005009&text&type=phone_number&app_absent=0" 
+           target="_blank"
+           class="w-14 h-14 rounded-full bg-[#25D366] flex items-center justify-center shadow-lg hover:shadow-xl hover:scale-110 transition-all duration-300"
+           aria-label="Chat on WhatsApp">
+            <i class="fab fa-whatsapp text-white text-2xl"></i>
+        </a>
+        <!-- Contact Support Button -->
+        <a href="../contact.html"
+           class="w-14 h-14 rounded-full bg-brand-primary flex items-center justify-center shadow-lg hover:shadow-xl hover:scale-110 transition-all duration-300"
+           aria-label="Contact Support">
+            <i class="fas fa-headset text-white text-xl"></i>
+        </a>
+    </div>
+
+
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../assets/js/script.js"></script>
+</body>
+
+</html>
